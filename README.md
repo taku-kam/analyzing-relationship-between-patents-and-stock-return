@@ -1,0 +1,1 @@
+# analyzing-relationship-between-patents-and-stock-return
